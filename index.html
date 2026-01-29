@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HomeStore - Đồ gia dụng cao cấp</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container navbar-content">
+        <div class="logo">
+          <div class="logo-icon">🏠</div>
+          <span>HomeStore</span>
+        </div>
+        <div class="search-bar">
+          <input type="text" placeholder="Tìm kiếm sản phẩm..." />
+        </div>
+        <div class="navbar-actions" id="navbarActions">
+          <button class="btn btn-secondary" id="loginBtn">👤 Đăng nhập</button>
+          <button class="btn btn-primary" id="registerBtn">Đăng ký</button>
+          <button class="cart-btn" id="cartBtn">
+            🛒
+            <span class="cart-badge" id="cartBadge">3</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Category Menu -->
+    <nav class="category-menu">
+      <div class="container category-list">
+        <button class="category-item active" data-category="all">
+          <div class="category-icon">📦</div>
+          <span>Tất cả sản phẩm</span>
+        </button>
+        <button class="category-item" data-category="cooking">
+          <div class="category-icon">🍳</div>
+          <span>Dụng cụ nấu ăn</span>
+        </button>
+        <button class="category-item" data-category="dishes">
+          <div class="category-icon">🍽️</div>
+          <span>Bát đĩa</span>
+        </button>
+        <button class="category-item" data-category="drinks">
+          <div class="category-icon">☕</div>
+          <span>Đồ uống</span>
+        </button>
+        <button class="category-item" data-category="storage">
+          <div class="category-icon">📥</div>
+          <span>Lưu trữ</span>
+        </button>
+        <button class="category-item" data-category="electric">
+          <div class="category-icon">⚡</div>
+          <span>Thiết bị điện</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Featured Products -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Sản phẩm nổi bật</h2>
+            <p class="section-subtitle">
+              Những sản phẩm được yêu thích nhất tại HomeStore
+            </p>
+          </div>
+          <a href="#" class="view-all">Xem tất cả →</a>
+        </div>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500&h=500&fit=crop"
+                alt="Bộ nồi"
+              />
+              <span class="badge badge-featured">Nổi bật</span>
+            </div>
+            <div class="product-info">
+              <h3>Bộ nồi inox cao cấp 5 món</h3>
+              <p class="price">2.490.000đ</p>
+              <button class="btn btn-primary add-to-cart">Thêm vào giỏ</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=500&h=500&fit=crop"
+                alt="Máy ép"
+              />
+              <span class="badge badge-featured">Nổi bật</span>
+            </div>
+            <div class="product-info">
+              <h3>Máy ép trái cây đa năng</h3>
+              <p class="price">1.890.000đ</p>
+              <button class="btn btn-primary add-to-cart">Thêm vào giỏ</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1593618998160-e34014e67546?w=500&h=500&fit=crop"
+                alt="Bộ dao"
+              />
+              <span class="badge badge-featured">Nổi bật</span>
+            </div>
+            <div class="product-info">
+              <h3>Bộ dao nhà bếp 7 món</h3>
+              <p class="price">890.000đ</p>
+              <button class="btn btn-primary add-to-cart">Thêm vào giỏ</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1544233726-9f1d2b27be8b?w=500&h=500&fit=crop"
+                alt="Nồi cơm"
+              />
+              <span class="badge badge-featured">Nổi bật</span>
+            </div>
+            <div class="product-info">
+              <h3>Nồi cơm điện thông minh</h3>
+              <p class="price">3.290.000đ</p>
+              <button class="btn btn-primary add-to-cart">Thêm vào giỏ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Products -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Sản phẩm mới</h2>
+            <p class="section-subtitle">
+              Khám phá những sản phẩm mới nhất vừa được ra mắt
+            </p>
+          </div>
+          <a href="#" class="view-all">Xem tất cả →</a>
+        </div>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop"
+                alt="Bình giữ nhiệt"
+              />
+              <span class="badge badge-new">Mới</span>
+            </div>
+            <div class="product-info">
+              <h3>Bình giữ nhiệt thông minh</h3>
+              <p class="price">450.000đ</p>
+              <button class="btn btn-primary add-to-cart">Thêm vào giỏ</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1481349518771-20055b2a7b24?w=500&h=500&fit=crop"
+                alt="Ly thủy tinh"
+              />
+              <span class="badge badge-new">Mới</span>
+            </div>
+            <div class="product-info">
+              <h3>Bộ ly thủy tinh cao cấp</h3>
+              <p class="price">320.000đ</p>
+              <button class="btn btn-primary add-to-cart">Thêm vào giỏ</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1585515320310-259814833e62?w=500&h=500&fit=crop"
+                alt="Máy xay"
+              />
+              <span class="badge badge-featured">Nổi bật</span>
+            </div>
+            <div class="product-info">
+              <h3>Máy xay sinh tố cầm tay</h3>
+              <p class="price">680.000đ</p>
+              <button class="btn btn-primary add-to-cart">Thêm vào giỏ</button>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?w=500&h=500&fit=crop"
+                alt="Hộp đựng"
+              />
+              <span class="badge badge-new">Mới</span>
+            </div>
+            <div class="product-info">
+              <h3>Hộp đựng thực phẩm 10 món</h3>
+              <p class="price">290.000đ</p>
+              <button class="btn btn-primary add-to-cart">Thêm vào giỏ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="logo">
+          <div class="logo-icon">🏠</div>
+          <span>HomeStore</span>
+        </div>
+        <p>© 2024 HomeStore. Tất cả quyền được bảo lưu.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
